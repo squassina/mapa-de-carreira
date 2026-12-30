@@ -4,17 +4,19 @@ Aplicação web interativa (Single-Page Application) concebida como instrumento 
 
 O instrumento foi projetado para atender profissionais, estudantes e gestores de diferentes áreas de atuação — incluindo saúde, direito, educação, engenharia, artes, administração, setor público e tecnologia.
 
+> **Limites.** As perguntas são próprias deste projeto, inspiradas nos três modelos. Elas não foram validadas estatisticamente e não são os testes oficiais. Use o resultado como ponto de partida para uma conversa de carreira, não como avaliação psicológica nem critério de contratação.
+
 ## Visão Geral e Funcionalidades
 
 * **Entrevista Estruturada com Pareamento Balanceado:**
 
-  * **Versão Padrão (24 questões):** 8 questões por módulo (RIASEC, Schein e DISC), garantindo equilíbrio entre agilidade e precisão estatística.
+  * **Versão Padrão (24 questões):** 8 questões por módulo (RIASEC, Schein e DISC), a opção mais rápida.
 
   * **Versão Estendida (42 questões):** 14 questões por módulo com cenários situacionais e dilemas comparativos de aprofundamento, preservando automaticamente as respostas já preenchidas na versão padrão.
 
-  * **Design de Blocos Incompletos Balanceados (BIBD):** As oito Âncoras de Schein são avaliadas em questões objetivas de 4 alternativas combinadas ciclicamente, eliminando a sobrecarga cognitiva de questões extensas e garantindo exposição estatística idêntica a todas as dimensões.
+  * **Design de Blocos Incompletos Balanceados (BIBD):** As oito Âncoras de Schein são avaliadas em questões objetivas de 4 alternativas combinadas ciclicamente, para que cada âncora apareça o mesmo número de vezes.
 
-* **Painel Analítico e Visualização de Dados:** Geração imediata de gráficos interativos (radar, barras horizontais e rosca), índices de nitidez psicométrica e indicadores-chave (KPIs) consolidando o código Holland, a âncora de carreira predominante e o estilo comportamental DISC.
+* **Painel Analítico e Visualização de Dados:** Geração imediata de gráficos interativos (radar, barras horizontais e rosca), índices de nitidez das respostas e indicadores-chave (KPIs) consolidando o código Holland, a âncora de carreira predominante e o estilo comportamental DISC.
 
 * **Síntese Diagnóstica e Cruzamento de Variáveis:**
 
@@ -24,7 +26,7 @@ O instrumento foi projetado para atender profissionais, estudantes e gestores de
 
   * Diretrizes estratégicas de desenvolvimento profissional e mapeamento de pontos de atenção.
 
-* **Fundamentação Metodológica:** Seção dedicada à exposição teórica dos três modelos psicométricos, acompanhada de uma matriz interativa filtrável por perfil comportamental.
+* **Fundamentação Metodológica:** Seção dedicada à exposição teórica dos três modelos, acompanhada de uma matriz interativa filtrável por perfil comportamental.
 
 ## Arquitetura e Tecnologias
 
@@ -48,7 +50,7 @@ Como toda a aplicação reside no arquivo único `index.html`, não há necessid
 
    * No menu lateral esquerdo, selecione **Pages**.
 
-   * Em **Build and deployment > Branch**, selecione `main` (diretório `/root`) e clique em **Save**.
+   * Em **Build and deployment > Branch**, selecione `master` (diretório `/ (root)`) e clique em **Save**.
 
 ## Referências Teóricas
 
