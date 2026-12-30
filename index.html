@@ -100,10 +100,10 @@
               <span>Alternativas Objetivas (4 a 6 opções)</span>
             </div>
             <h2 class="font-serif-display text-2xl sm:text-3xl font-semibold text-[#262A28]">
-              Mapeamento de identidade profissional com precisão analítica
+              Mapeamento de interesses, valores e estilo profissional
             </h2>
             <p class="text-sm sm:text-base text-[#525855] leading-relaxed">
-              Esta entrevista integra os modelos <strong>RIASEC</strong>, <strong>Âncoras de Schein</strong> e <strong>DISC</strong> com pareamento combinatório equilibrado — evitando perguntas longas com excesso de alternativas. Escolha entre a <strong>Versão Padrão (24 questões)</strong> ou a <strong>Versão Estendida (42 questões)</strong> para máxima granularidade diagnóstica.
+              Esta entrevista integra os modelos <strong>RIASEC</strong>, <strong>Âncoras de Schein</strong> e <strong>DISC</strong> com pareamento combinatório equilibrado — evitando perguntas longas com excesso de alternativas. Escolha entre a <strong>Versão Padrão (24 questões)</strong> ou a <strong>Versão Estendida (42 questões)</strong> para respostas mais detalhadas.
             </p>
           </div>
           <div class="flex flex-col sm:flex-row lg:flex-col gap-2 shrink-0">
@@ -120,7 +120,7 @@
           <div>
             <span class="text-xs font-bold uppercase tracking-wider text-[#1E4D5C]">Profundidade da Avaliação</span>
             <p id="mode-description" class="text-xs text-[#525855] mt-0.5">
-              <strong>Modo Padrão (24 questões):</strong> 8 questões por módulo (~5 min). Equilíbrio ideal entre agilidade e precisão.
+              <strong>Modo Padrão (24 questões):</strong> 8 questões por módulo (~5 min). Versão mais rápida.
             </p>
           </div>
           <div class="inline-flex p-1 rounded-xl bg-[#EFECE6] border border-[#DCD6C8] shrink-0">
@@ -217,7 +217,7 @@
               Seu Perfil Tridimensional e Parecer de Carreira
             </h2>
             <p class="text-sm sm:text-base text-[#525855] leading-relaxed">
-              Esta seção consolida suas escolhas nos três instrumentos psicométricos para revelar <strong>o que</strong> engaja você (Código Holland), <strong>por que</strong> você toma decisões de carreira (Âncora de Schein) e <strong>como</strong> você opera sob pressão e em equipe (Perfil DISC).
+              Esta seção consolida suas escolhas nos três modelos para revelar <strong>o que</strong> engaja você (Código Holland), <strong>por que</strong> você toma decisões de carreira (Âncora de Schein) e <strong>como</strong> você opera sob pressão e em equipe (Perfil DISC).
             </p>
           </div>
           <div class="flex flex-col sm:flex-row lg:flex-col gap-2 shrink-0">
@@ -232,7 +232,7 @@
 
         <div id="incomplete-alert" class="hidden mt-6 p-4 rounded-xl bg-[#FDF4F0] border border-[#EBC7B9] flex flex-col sm:flex-row sm:items-center justify-between gap-4">
           <div class="text-sm text-[#7D3C27]">
-            <strong>Entrevista em andamento:</strong> Você respondeu <span id="alert-answered-count">0</span> de <span id="alert-total-count">24</span> questões ativas. Complete todas as perguntas para máxima precisão estatística ou simule um perfil para explorar o painel.
+            <strong>Entrevista em andamento:</strong> Você respondeu <span id="alert-answered-count">0</span> de <span id="alert-total-count">24</span> questões ativas. Complete todas as perguntas para ver o resultado completo ou simule um perfil para explorar o painel.
           </div>
           <div class="flex gap-2 shrink-0">
             <button onclick="switchView('interview')" class="px-3.5 py-2 rounded-lg bg-[#C86D51] text-white text-xs font-semibold hover:bg-[#B25B40]">
@@ -289,7 +289,7 @@
             <div>
               <div class="flex items-center gap-2 mb-2">
                 <span class="text-lg">📐</span>
-                <h3 class="text-sm font-bold uppercase tracking-wider text-[#1E4D5C]">Nitidez & Amplitude Psicométrica</h3>
+                <h3 class="text-sm font-bold uppercase tracking-wider text-[#1E4D5C]">Nitidez & Amplitude das Respostas</h3>
               </div>
               <div id="profile-sharpness-box" class="space-y-2.5 text-xs text-[#3C423F] leading-relaxed"></div>
             </div>
@@ -380,7 +380,7 @@
       <div class="bg-[#FFFFFF] border border-[#E6E2D8] rounded-2xl p-6 sm:p-8 shadow-sm space-y-6">
         <div class="max-w-3xl space-y-2">
           <span class="inline-block text-xs font-bold uppercase tracking-wider px-3 py-1 rounded-full bg-[#F4EFEA] text-[#9E523B]">
-            📚 Fundamentação Científica e Psicométrica
+            📚 Modelos de Referência
           </span>
           <h2 class="font-serif-display text-2xl sm:text-3xl font-semibold text-[#262A28]">
             Por que integrar RIASEC, Âncoras de Schein e DISC?
@@ -463,7 +463,7 @@
 
   <footer class="bg-[#FFFFFF] border-t border-[#E6E2D8] mt-12">
     <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8 py-5 flex flex-col sm:flex-row items-center justify-between gap-2 text-xs text-[#757C78]">
-      <span>Instrumento Multidimensional de Avaliação Vocacional e Diagnóstico de Carreira</span>
+      <span>Questionário de apoio à conversa de carreira. Não foi validado estatisticamente e não substitui avaliação psicológica.</span>
       <span>Baseado nos modelos RIASEC (Holland), Âncoras de Carreira (Schein) e DISC (Marston)</span>
     </div>
   </footer>
@@ -1247,11 +1247,11 @@
       if (state.mode === "standard") {
         btnStd.className = "px-3.5 py-2 rounded-lg text-xs font-bold transition-all bg-[#1E4D5C] text-white shadow-sm";
         btnExt.className = "px-3.5 py-2 rounded-lg text-xs font-bold transition-all text-[#4A504D] hover:text-[#262A28]";
-        desc.innerHTML = "<strong>Modo Padrão (24 questões):</strong> 8 questões por módulo (~5 min). Equilíbrio ideal entre agilidade e precisão.";
+        desc.innerHTML = "<strong>Modo Padrão (24 questões):</strong> 8 questões por módulo (~5 min). Versão mais rápida.";
       } else {
         btnExt.className = "px-3.5 py-2 rounded-lg text-xs font-bold transition-all bg-[#1E4D5C] text-white shadow-sm";
         btnStd.className = "px-3.5 py-2 rounded-lg text-xs font-bold transition-all text-[#4A504D] hover:text-[#262A28]";
-        desc.innerHTML = "<strong>Modo Estendido (42 questões):</strong> 14 questões por módulo (~9 min). Máxima resolução estatística e desempate fino entre dimensões.";
+        desc.innerHTML = "<strong>Modo Estendido (42 questões):</strong> 14 questões por módulo (~9 min). Mais perguntas por dimensão, com menos empates.";
       }
     }
 
